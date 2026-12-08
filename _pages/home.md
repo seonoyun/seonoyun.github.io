@@ -75,7 +75,7 @@ author_profile: false
 
   <div style="margin-bottom: 30px;">
     <p style="margin-bottom: 5px;">
-      <strong style="font-size: 1.2em;">The Effect of Pension Receipt on Elderly Labor Supply: Evidence from Increases in the Pension Eligibility Age in Korea</strong> (with Seongjin Jin)
+      <strong style="font-size: 1.2em;">The Effect of Pension Receipt on Elderly Labor Supply: Evidence from Increases in the Pension Eligibility Age in Korea</strong> (with <a href="https://sites.google.com/view/seongjinjin/" target="_blank" rel="noopener noreferrer">Seongjin Jin</a>)
     </p>
   </div>
 
