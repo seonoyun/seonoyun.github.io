@@ -71,4 +71,12 @@ author_profile: false
     </p>
   </div>
 
+  <h3 style="margin-top: 0.8em; margin-bottom: 0.8em;">Work in Progress</h3>
+
+  <div style="margin-bottom: 30px;">
+    <p style="margin-bottom: 5px;">
+      <strong style="font-size: 1.2em;">The Effect of Pension Receipt on Elderly Labor Supply: Evidence from Increases in the Pension Eligibility Age in Korea</strong> (with Seongjin Jin)
+    </p>
+  </div>
+
 </div>
